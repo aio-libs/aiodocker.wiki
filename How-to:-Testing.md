@@ -1,5 +1,3 @@
-# How To Test
-
 First install dependencies by: 
 ```console
 $ pip install -r requirements/base.txt
